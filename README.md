@@ -18,6 +18,243 @@
   </a>
 </p>
 
+<details>
+  <summary><b> Materias PLan IC </b></summary>
+  <ul>
+<h3 align="center"> ✦ · ───────── · 1er Año · ───────── · ✦ </h3> 
+
+<table align="center">
+  <tr>
+    <td align="center" width="30%" valign="top">
+      <h1>🤖
+      <a href="https://github.com/JoulesCod/UNLP/tree/main/IAI">
+        <img src="https://img.shields.io/badge/IAI-8A2BE2?style=for-the-badge" />
+      </a>
+      </h1>
+        <p> Introducción a la Informática: <br> Curso de ingreso de Ing en Computación <br> (parte de informática) </p>
+        <img src="https://img.shields.io/badge/Language-R--Info-8A2BE2?style=flat-square&logo=R-info" />
+    </td>
+    <td align="center" width="30%" valign="top">
+      <h1> 🚼
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Mate%20Pi">
+          <img src="https://img.shields.io/badge/Mate_Pi-8A2BE2?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Matemática Para Ingeniería: <br> Curso de ingreso de Ing en Computación <br> (parte de ingeniería) <br> </p>
+    </td>
+  </tr>
+  
+  <tr>
+    <td align="center" width="30%" valign="top">
+      <h1> 🐆
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Progra%20I">
+          <img src="https://img.shields.io/badge/Progra I-8A2BE2?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Programación I: (1er semestre) </p>
+        <img src="https://img.shields.io/badge/Language-Pascal-8A2BE2?style=flat-square&logo=Pascal" />
+    </td>
+    <td align="center" width="30%" valign="top">
+      <h1> 🧮
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Mate%20A">
+          <img src="https://img.shields.io/badge/Mate_A-8A2BE2?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Matemática A: <br> (1er semestre) <br> </p>
+    </td>
+    <td align="center" width="30%" valign="top">
+      <h1> 👨‍🦽‍➡️
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Fundamentos%20de%20Arquitectura%20de%20Computadoras%20(FAC)">
+          <img src="https://img.shields.io/badge/FAC-8A2BE2?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Fundamentos de Arquitectura de Computadoras: (1er semestre) </p>
+        <img src="https://img.shields.io/badge/Language-Assembly-8A2BE2?style=flat-square&logo=Assembly" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="30%" valign="top">
+      <h1> 💸
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Progra%20II%20">
+          <img src="https://img.shields.io/badge/Progra II-8A2BE2?style=for-the-badge" />
+        </a>
+     </h1>
+        <p> Programación II: (2do semestre)</p>
+        <img src="https://img.shields.io/badge/Language-Pascal,_Java,_R--info-8A2BE2?style=flat-square&logo=Pascal" />
+    </td>
+    <td align="center" width="30%" valign="top"> 
+      <h1> 📱
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Mate%20B">
+          <img src="https://img.shields.io/badge/Mate_B-8A2BE2?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Matemática B: <br> (2do semestre) <br> </p>
+    </td>
+    <td align="center" width="30%" valign="top">
+      <h1> 🛶
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/F%C3%ADsica%20I">
+          <img src="https://img.shields.io/badge/Física_I-8A2BE2?style=for-the-badge" />
+        </a>
+     </h1>
+        <p> Física I: <br> (2do semestre) <br> </p>
+    </td>
+  </tr>
+</table>
+
+<h3 align="center"> ✦ · ───────── · 2do Año · ───────── · ✦ </h3>
+ 
+<table align="center">
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <h1> 🥝
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Progra%20III">
+          <img src="https://img.shields.io/badge/Progra_III-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Programación III: (1er semestre) </p>
+        <img src="https://img.shields.io/badge/Language-Java-3E9B8A?style=flat-square&logo=Java" />
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1>🧦
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Mate%20C">
+          <img src="https://img.shields.io/badge/Mate_C-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Matemática C: (1er semestre) </p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> 🖨️
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Arquitecturas%20de%20Computadoras%20(ACIC%20-%20CAC)%20">
+          <img src="https://img.shields.io/badge/ACIC--CAC-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Arquitectura de Computadoras: (1er semestre) </p>
+        <img src="https://img.shields.io/badge/Language-Assembly-3E9B8A?style=flat-square&logo=Assembly" />
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> 💻
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Taller%20de%20Lenguajes%20I%20">
+          <img src="https://img.shields.io/badge/Taller_I-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Taller de Lenguajes I: (1er semestre) </p>
+        <img src="https://img.shields.io/badge/Language-C-3E9B8A?style=flat-square&logo=C" />
+    </td>
+  
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <h1> ☕
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Taller%20de%20Lenguajes%20II">
+          <img src="https://img.shields.io/badge/Taller_II-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Taller de Lenguajes II: (2do semestre) </p>
+        <img src="https://img.shields.io/badge/Language-Java-3E9B8A?style=flat-square&logo=Java" />
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> 💀
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Mate%20D">
+          <img src="https://img.shields.io/badge/Mate_D-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Matemática D: (2do semestre) </p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> 🐧
+      <a href="https://github.com/JoulesCod/UNLP/tree/main/Conceptos%20de%20sistemas%20operativos%20(CSO%20-%20ISO)">
+        <img src="https://img.shields.io/badge/CSO-3E9B8A?style=for-the-badge" />
+      </a>
+      </h1>
+        <p> Conceptos de Sistemas Operativos: (2do semestre) </p>
+        <img src="https://img.shields.io/badge/Language-Bash-3E9B8A?style=flat-square&logo=Bash" />
+    </td>
+    <td align="center" width="25%" valign="top"> 
+      <h1> 🏰
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/F%C3%ADsica%20II">
+          <img src="https://img.shields.io/badge/Física_II-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Física II: (2do semestre) </p>
+    </td>
+  </tr>
+</table>
+
+<h3 align="center"> ✦ · ───────── · 3er Año · ───────── · ✦ </h3>
+ 
+<table align="center">
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <h1> 🪾
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Conceptos%20de%20Bases%20de%20Datos%20(CBD)">
+          <img src="https://img.shields.io/badge/CBD-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Conceptos de Bases de Datos: <br> (1er semestre) </p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> 📉
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Probabilidades%20y%20Estad%C3%ADstica%20(Proba)">
+          <img src="https://img.shields.io/badge/Proba-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Probabilidades y Estadística: <br> (1er semestre) <br> </p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> 📁
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Introducci%C3%B3n%20al%20Dise%C3%B1o%20L%C3%B3gico%20(IDL)">
+          <img src="https://img.shields.io/badge/IDL-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Introducción a Diseño Lógico: <br> (1er semestre) </p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> 💣
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Electr%C3%B3nica%20y%20Electrotecnia">
+          <img src="https://img.shields.io/badge/Electro-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> Electrónica y Electrotecnia: <br> (1er semestre) </p>
+    </td>
+  
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <h1> ❔❔❔
+        <a href="link">
+          <img src="https://img.shields.io/badge/x-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> x:<br>(2do semestre) </p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> ❔❔❔
+        <a href="link">
+          <img src="https://img.shields.io/badge/x-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> x: <br> (2do semestre) <br> </p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h1> ❔❔❔
+      <a href="link">
+        <img src="https://img.shields.io/badge/x-3E9B8A?style=for-the-badge" />
+      </a>
+      </h1>
+        <p> x: <br> (2do semestre)</p>
+    </td>
+    <td align="center" width="25%" valign="top"> 
+      <h1> ❔❔❔
+        <a href="link">
+          <img src="https://img.shields.io/badge/x-3E9B8A?style=for-the-badge" />
+        </a>
+      </h1>
+        <p> x: <br> (2do semestre) <br> </p>
+    </td>
+  </tr>
+</table>
+  </ul>
+</details>
+
 In the **UNLP** repository you'll find notes, summaries, exams, and information about the courses I've already completed and the ones I'm currently taking. <br>
 
 - If you're studying <mark><mark>**any Engineering degree**</mark></mark>, you'll probably find the Math, Physics and other shared courses useful. <br>
