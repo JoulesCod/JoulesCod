@@ -19,7 +19,7 @@
 </p>
 
 <details>
-  <summary><b> Materias PLan IC </b></summary>
+  <summary><h2> Materias PLan IC </h2></summary>
   <ul>
 <h3 align="center"> ✦ · ───────── · 1er Año · ───────── · ✦ </h3> 
 
