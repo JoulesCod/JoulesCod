@@ -19,7 +19,7 @@
 </p>
 
 <details>
-  <summary><h2> Materias PLan IC </h2></summary>
+  <summary><h2> Materias Ingeniería en Computación - Plan 2024 </h2></summary>
   <ul>
 <h3 align="center"> ✦ · ───────── · 1er Año · ───────── · ✦ </h3> 
 
