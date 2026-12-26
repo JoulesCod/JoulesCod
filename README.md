@@ -264,8 +264,8 @@ In the **UNLP** repository you'll find notes, summaries, exams, and information 
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=JoulesCod&show_icons=true&theme=radical" alt="JoulesCod GitHub Stats" width="46.35%" /> error, opción temporal -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoulesCod&theme=radical" alt="JoulesCod GitHub Stats" width="30%" /> <!-- TEMPORAL -->
+  <!-- <img src="https://github-readme-stats.shion.dev/api?username=JoulesCod&show_icons=true&theme=radical" alt="JoulesCod GitHub Stats" width="46.35%" /> -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoulesCod&theme=radical" alt="JoulesCod GitHub Stats" width="33%" /> <!-- TEMPORAL -->
   &nbsp;&nbsp;
   <img src="https://streak-stats.demolab.com?user=JoulesCod&theme=radical" alt="JoulesCod GitHub Streak" width="49%" />
 </p>
