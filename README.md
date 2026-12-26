@@ -14,9 +14,11 @@
 ## 📚 Looking for UNLP resources?
 <p align="left">
   <a href="https://github.com/JoulesCod/UNLP/tree/main">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=JoulesCod&repo=UNLP&theme=radical" width="50%" />
+    <img src="https://github-readme-stats.shion.dev/api/pin/?username=JoulesCod&repo=UNLP&theme=radical" width="50%" /> error, opción temporal -->
+    <img src="https://opengraph.githubassets.com/1/JoulesCod/UNLP" alt="Repositorio UNLP de JoulesCod" width="30%" /> <!-- TEMPORAL -->
   </a>
 </p>
+
 
 <details>
   <summary><h2> Materias Ingeniería en Computación - Plan 2024 </h2></summary>
@@ -262,7 +264,8 @@ In the **UNLP** repository you'll find notes, summaries, exams, and information 
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=JoulesCod&show_icons=true&theme=radical" alt="JoulesCod GitHub Stats" width="46.35%" />
+  <img src="https://github-readme-stats.shion.dev/api?username=JoulesCod&show_icons=true&theme=radical" alt="JoulesCod GitHub Stats" width="46.35%" /> error, opción temporal -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoulesCod&theme=radical" alt="JoulesCod GitHub Stats" width="30%" /> <!-- TEMPORAL -->
   &nbsp;&nbsp;
   <img src="https://streak-stats.demolab.com?user=JoulesCod&theme=radical" alt="JoulesCod GitHub Streak" width="49%" />
 </p>
